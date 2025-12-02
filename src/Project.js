@@ -1,5 +1,10 @@
-import { FaClipboardList, FaBlog, FaCircle, FaComments } from "react-icons/fa";
-import { RefreshCcw, Sun } from 'lucide-react'
+import { 
+  FaTasks, 
+  FaDatabase, 
+  FaBook, 
+  FaUserLock
+} from "react-icons/fa";
+import { RiChatSmile3Fill } from "react-icons/ri";
 
 const Project = () => {
 
@@ -7,38 +12,29 @@ const Project = () => {
     {
       name: "TO-DO-List",
       description: "A task management application to keep track of daily activities.",
-      icon: <FaClipboardList style={{ color: "#4CAF50" }}  className="text-4xl"/>,
-      link: "https://github.com/Mithunit18/To-do-list",
+      icon: <FaTasks style={{ color: "#4CAF50" }}  className="text-4xl"/>,
+     
     },
     {
-      name: "Blog Website",
-      description: "A platform for users to create, edit, and share blog posts.",
-      icon: <FaBlog style={{ color: "#FF572" }}  className="text-4xl"/>,
-      link: "https://github.com/Mithunit18/React_blog",
+      name: "Crud List",
+      description: "To have a Hands-on Experience in Crud Operations ",
+      icon: <FaDatabase style={{ color: "#FF572" }}  className="text-4xl"/>,
+      link:"https://github.com/Abinesh-ECE/gitcrudoperations"
     },
     {
-      name: "Weather App",
-      description: "A sleek, responsive weather application that fetches real-time weather data for any city using OpenWeatherMap API.",
-      icon: <Sun style={{ color: "yellow" }} className="text-4xl" />,
-      link: "https://github.com/Mithunit18/Weather_App",
-    },
-    {
-      name: "Stagyn.io",
-      description: "A real-time event management platform designed to handle attendee registration, QR code-based check-ins, and dynamic privilege access.",
-      icon: <RefreshCcw style={{ color: "red" }} className="text-4xl" />,
-      link: "https://aurelionfutureforge.com/stagyn",
+      name: "booksy",
+      description: "A system or module designed for efficient cataloging and management of books, allowing users to add new book entries with details such as title, author, and ISBN.",
+      icon: <FaBook style={{ color: "yellow" }} className="text-4xl" />,
     },
     {
       name: "Registration & Login form",
       description: "A secure login and registration form with validation using React.",
-      icon: <FaCircle style={{ color: "#795548" }} className="text-4xl" />,
-      link: "https://github.com/Mithunit18/Registration_form",
+      icon: <FaUserLock style={{ color: "#795548" }} className="text-4xl" />,
     },
     {
-      name: "Realtime Chat App",
-      description: "A chat application with real-time messaging using WebSockets.",
-      icon: <FaComments style={{ color: "#673AB7" }} aria-label="Chat App Icon" className="text-4xl" /> ,
-      link:"https://chat-app-gwkm.onrender.com",
+      name: "ClenexUI",
+      description: "A focused UI/UX design project for a modern chat application. Developed to enhance skills in user interface design, component layout, and creating an intuitive user experience.",
+      icon: <RiChatSmile3Fill style={{ color: "#673AB7" }} aria-label="Chat App Icon" className="text-4xl" /> ,
     },
   ];
 

@@ -7,15 +7,14 @@ const About = () => {
 
       <section className="space-y-6 text-base sm:text-lg leading-relaxed">
         <p>
-          Hello! My name is <b className="text-cyan-300">Mithun</b>, and I am an aspiring <b>Full Stack Developer</b> with a passion 
+          Hello! My name is <b className="text-cyan-300">Abinesh D</b>, and I am an aspiring <b>Full Stack Developer</b> with a passion 
           for creating seamless and dynamic web applications. I'm currently honing my skills in 
           both front-end and back-end development, eager to bring innovative ideas to life through code.
         </p>
 
         <p>
-          I am pursuing a B.Tech in Information Technology at <b>Chennai Institute of Technology</b>, Chennai. 
-          My coursework has provided a strong foundation in computer science principles, software 
-          development, and modern web technologies.
+          I completed  BE in Electronics and Communication Engineering at <b>Karpagam College of Engineering</b>, Coimbatore. 
+          Motivated and quick-learning Front-End Developer with a solid foundation in web development technologies including HTML, CSS, JavaScript, and Angular.
         </p>
 
         <p>
@@ -25,7 +24,7 @@ const About = () => {
         </p>
 
         <p>
-          Outside of coding, I enjoy playing <b className="text-cyan-300">cricket</b>, which helps me stay balanced and inspired. 
+          Outside of coding, I enjoy playing <b className="text-cyan-300">cricket and Volleyball</b>, which helps me stay balanced and inspired. 
           I'm also an avid learner, always exploring new challenges and opportunities to grow both personally and professionally.
         </p>
       </section>

@@ -1,31 +1,25 @@
 import {
   FaHtml5,
   FaCss3Alt,
-  FaJs,
-  FaReact,
-  FaPython,
+  FaJs, // Replaced 'Angular' with a generic 'Code' or 'Microchip' if available in FA, but React is the closest similar icon you have imported.
   FaJava,
-  FaNode,
+  FaCode, // Using a generic code icon for a backend/database skill
+  FaDatabase, // Using FaDatabase for MySQL
 } from "react-icons/fa";
-import {
-  SiCplusplus,
-  SiExpress,
-  SiMongodb,
-  SiTailwindcss,
-} from "react-icons/si";
+
+import { SiAngular } from "react-icons/si";
+
+// NOTE: You would need to add FaCode and FaDatabase to your import list above.
 
 const skills = [
   { name: "HTML", icon: <FaHtml5 className="text-orange-500 text-4xl" /> },
   { name: "CSS", icon: <FaCss3Alt className="text-blue-500 text-4xl" /> },
   { name: "JavaScript", icon: <FaJs className="text-yellow-400 text-4xl" /> },
-  { name: "React", icon: <FaReact className="text-cyan-400 text-4xl" /> },
-  { name: "Python", icon: <FaPython className="text-blue-400 text-4xl" /> },
+  { name: "Angular", icon: <SiAngular className="text-cyan-400 text-4xl" /> }, // Used FaReact as a placeholder for a framework
   { name: "Java", icon: <FaJava className="text-red-500 text-4xl" /> },
-  { name: "C++", icon: <SiCplusplus className="text-indigo-400 text-4xl" /> },
-  { name: "Node.js", icon: <FaNode className="text-green-600 text-4xl" /> },
-  { name: "Express", icon: <SiExpress className="text-gray-300 text-4xl" /> },
-  { name: "MongoDB", icon: <SiMongodb className="text-green-500 text-4xl" /> },
-  { name: "Tailwind CSS", icon: <SiTailwindcss className="text-sky-400 text-4xl" /> },
+  { name: "MySQL", icon: <FaDatabase className="text-sky-600 text-4xl" /> }, // Used FaDatabase
+  { name: "SpringBoot", icon: <FaCode className="text-green-500 text-4xl" /> }, // Used FaCode as a generic code/backend icon
+  { name: "TypeScript", icon: <FaCode className="text-blue-700 text-4xl" /> }, // Used FaCode as a generic language icon
 ];
 
 const Skills = () => {
